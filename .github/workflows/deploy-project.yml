@@ -2,7 +2,11 @@ name: Deploy project folder to GitHub Pages
 
 on:
   push:
-    branches: ["master"]
+    branches:
+      - master
+    paths:
+      - "project/**"
+      - ".github/workflows/deploy-project.yml"
   workflow_dispatch:
 
 permissions:
