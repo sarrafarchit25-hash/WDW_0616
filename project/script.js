@@ -46,7 +46,19 @@ const products = [
         name: "Sunglasses",
         price: 799,
         image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500"
-    }
+    },
+    {
+    id: 9,
+    name: "Bluetooth Speaker",
+    price: 1299,
+    image: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500"
+},
+{
+    id: 10,
+    name: "Gaming Mouse",
+    price: 899,
+    image: "https://images.unsplash.com/photo-1527814050087-3793815479db?w=500"
+}
 ];
 
 let cart = [];
